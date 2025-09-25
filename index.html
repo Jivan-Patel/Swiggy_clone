@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grocery Store Online: Grocery Delivery App | Swiggy Instamart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="top">
+            <div class="location">
+                <div class="location_icon icon">
+                    <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/instamart-assets/LocateWhite@5x.png"
+                        alt="Location">
+                </div>
+                <div>
+                    <div class="add_location">
+                        <div class="locationtop">
+                            Add your location
+                            <svg width="12" height="13" viewBox="0 0 12 13" fill="none" aria-hidden="true"
+                                strokeColor="rgba(2, 6, 12, 0.92)" fillColor="#0050FF">
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M1.309 4.277a.9.9 0 0 0-.096 1.27l3.362 3.91q.015.014.028.032c.151.176.32.373.486.519.195.17.501.377.927.377s.732-.206.927-.377c.165-.146.335-.343.486-.52l.028-.031 3.33-3.873a.9.9 0 1 0-1.365-1.173l-3.33 3.872-.076.088-.076-.088-3.362-3.91a.9.9 0 0 0-1.27-.096"
+                                    fill="#0050FF" fill-opacity="0.92"></path>
+                            </svg>
+                        </div>
+                        <div class="locationtop">
+                            To see items in your area
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="account">
+                <img src="data:image/png;base64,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" alt="">
+
+            </div>
+        </div>
+
+
+        <div class="search">
+            <div><input type="search" placeholder="Search for ''Mobiles''"></div>
+            <div>
+                <svg class="searchicon" width="20" height="21" viewBox="0 0 20 21" fill="none" aria-hidden="true"
+                    strokeColor="rgba(2, 6, 12, 0.92)" fillColor="rgba(2, 6, 12, 0.92)">
+                    <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M13.1 8.842a5.25 5.25 0 1 1-10.5 0 5.25 5.25 0 0 1 10.5 0m-.957 5.338a6.85 6.85 0 1 1 .993-.98l5.183 4.76a.963.963 0 1 1-1.354 1.368z"
+                        fill="rgba(2, 6, 12, 0.92)" fill-opacity="0.92"></path>
+                </svg>
+            </div>
+        </div>
+
+        <div class="banner">
+            <div class="mainbanner">
+                <img src="./assets/baner.png" alt="">
+            </div>
+            <div class="bannercards">
+                <div class="bannercard">
+                    <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_164/MERCHANDISING_BANNERS/IMAGES/MERCH/2025/9/19/a03e3e9c-e8e3-49a1-8c1a-cc8070b54646_Freshcorner.png"
+                        alt="">
+                </div>
+                <div class="bannercard">
+                    <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_164/MERCHANDISING_BANNERS/IMAGES/MERCH/2025/9/19/46993b49-52ab-4b68-aa11-3726b0acf486_Indulgencecorner.png"
+                        alt="">
+                </div>
+                <div class="bannercard">
+                    <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_164/MERCHANDISING_BANNERS/IMAGES/MERCH/2025/9/21/d4b9e261-1b04-44bb-8dac-d14a6a47884e_Mobileselectronics.png"
+                        alt="">
+                </div>
+                <div class="bannercard">
+                    <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_164/MERCHANDISING_BANNERS/IMAGES/MERCH/2025/9/25/190927a6-75f9-4bb8-b249-a02eac92fe25_Cetaphil1.png"
+                        alt="">
+                </div>
+                <div class="bannercard">
+                    <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_164/MERCHANDISING_BANNERS/IMAGES/MERCH/2025/9/20/79ff0a53-74d4-4b7a-83e1-fb2c0ebb20d6_Groceryessentials.png"
+                        alt="">
+                </div>
+                <div class="bannercard">
+                    <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_164/MERCHANDISING_BANNERS/IMAGES/MERCH/2025/9/21/2a7dc59d-a232-422f-9b53-943ca2d72a21_d65afeae475e4bb5bd4f1f8da9d60503Homekitchen.png"
+                        alt="">
+                </div>
+                <div class="bannercard">
+                    <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_164/MERCHANDISING_BANNERS/IMAGES/MERCH/2025/9/19/74c92fa5-9f72-4a52-8740-e1341756a0dd_Babycare.png"
+                        alt="">
+                </div>
+                <div class="bannercard">
+                    <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_164/MERCHANDISING_BANNERS/IMAGES/MERCH/2025/9/19/4e233377-edad-4a83-8981-0c85e36bfa13_Cleaningessentials.png"
+                        alt="">
+                </div>
+                <div class="bannercard">
+                    <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_164/MERCHANDISING_BANNERS/IMAGES/MERCH/2025/9/19/dd2a3c81-bee0-47f1-8c01-75c84fde8258_Toyscollection.png"
+                        alt="">
+                </div>
+                <div class="bannercard">
+                    <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_164/MERCHANDISING_BANNERS/IMAGES/MERCH/2025/9/19/4db19be1-1879-405a-a371-ff5f0a80bf57_Healthwellness.png"
+                        alt="">
+                </div>
+            </div>
+        </div>
+
+
+        <div class="products">
+            <div class="productcart">
+                <div class="productimg">
+                    <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/NI_CATALOG/IMAGES/CIW/2025/7/25/1abd8cd0-d5b0-434f-9f85-5b59b1f9fbe9_53UAG2RD0A.png"
+                        alt="">
+                </div>
+                <div class="time">
+                    4 MINS
+                </div>
+                <div class="productname">
+                    Hammer Airflow Plus In-Ear Trul...
+                </div>
+                <div class="unit">
+                    1 unit
+                </div>
+                <div class="price">
+                    &#8377;399 <del>&#8377;4999</del>
+                </div>
+            </div>
+            <div class="productcart">
+                <div class="productimg">
+                    <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/NI_CATALOG/IMAGES/CIW/2025/8/11/f5806b27-a185-462e-a4cf-42ba259c61df_298687.png"
+                        alt="">
+                </div>
+                <div class="time">
+                    4 MINS
+                </div>
+                <div class="productname">
+                    Hammer Airflow Plus In-Ear Trul...
+                </div>
+                <div class="unit">
+                    1 unit
+                </div>
+                <div class="price">
+                    &#8377;399 <del>&#8377;4999</del>
+                </div>
+            </div>
+            <div class="productcart">
+                <div class="productimg">
+                    <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/NI_CATALOG/IMAGES/CIW/2024/12/11/aa959e4d-7ec8-496d-a8c5-4bac45944096_276267_1.jpg"
+                        alt="">
+                </div>
+                <div class="time">
+                    4 MINS
+                </div>
+                <div class="productname">
+                    Hammer Airflow Plus In-Ear Trul...
+                </div>
+                <div class="unit">
+                    1 unit
+                </div>
+                <div class="price">
+                    &#8377;399 <del>&#8377;4999</del>
+                </div>
+            </div>
+            <div class="productcart">
+                <div class="productimg">
+                    <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/NI_CATALOG/IMAGES/CIW/2024/4/9/8382664d-1df3-4efb-ab16-5d1fa6931cac_Appliancesinstamax_9BTKX60NUP_MN.jpg"
+                        alt="">
+                </div>
+                <div class="time">
+                    4 MINS
+                </div>
+                <div class="productname">
+                    Hammer Airflow Plus In-Ear Trul...
+                </div>
+                <div class="unit">
+                    1 unit
+                </div>
+                <div class="price">
+                    &#8377;399 <del>&#8377;4999</del>
+                </div>
+            </div>
+            <div class="productcart">
+                <div class="productimg">
+                    <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/NI_CATALOG/IMAGES/CIW/2025/6/10/ed244a1c-2177-4c16-a1c0-3ec5764d2c13_343913_1.png"
+                        alt="">
+                </div>
+                <div class="time">
+                    4 MINS
+                </div>
+                <div class="productname">
+                    Hammer Airflow Plus In-Ear Trul...
+                </div>
+                <div class="unit">
+                    1 unit
+                </div>
+                <div class="price">
+                    &#8377;399 <del>&#8377;4999</del>
+                </div>
+            </div>
+            <div class="productcart">
+                <div class="productimg">
+                    <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/NI_CATALOG/IMAGES/CIW/2024/12/4/fbfa5b9e-ca1d-40a8-a7da-fccc01d3508b_883960_1.png"
+                        alt="">
+                </div>
+                <div class="time">
+                    4 MINS
+                </div>
+                <div class="productname">
+                    Hammer Airflow Plus In-Ear Trul...
+                </div>
+                <div class="unit">
+                    1 unit
+                </div>
+                <div class="price">
+                    &#8377;399 <del>&#8377;4999</del>
+                </div>
+            </div>
+            <div class="productcart">
+                <div class="productimg">
+                    <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/NI_CATALOG/IMAGES/CIW/2025/9/9/bfaa07e4-92bd-43f5-a056-664043eb7166_259758_1.png"
+                        alt="">
+                </div>
+                <div class="time">
+                    4 MINS
+                </div>
+                <div class="productname">
+                    Hammer Airflow Plus In-Ear Trul...
+                </div>
+                <div class="unit">
+                    1 unit
+                </div>
+                <div class="price">
+                    &#8377;399 <del>&#8377;4999</del>
+                </div>
+            </div>
+            <div class="productcart">
+                <div class="productimg">
+                    <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/NI_CATALOG/IMAGES/CIW/2025/6/12/442267da-bd06-4b30-bfc6-628434033fdc_279239_1.png"
+                        alt="">
+                </div>
+                <div class="time">
+                    4 MINS
+                </div>
+                <div class="productname">
+                    Hammer Airflow Plus In-Ear Trul...
+                </div>
+                <div class="unit">
+                    1 unit
+                </div>
+                <div class="price">
+                    &#8377;399 <del>&#8377;4999</del>
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <h3>Hot deals</h3>
+        </div>
+    </div>
+
+    <div class="products">
+        <div class="productcart">
+            <div class="productimg">
+                <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/765ff374dd4023fde2d3936ec482814d"
+                    alt="">
+            </div>
+            <div class="time">
+                4 MINS
+            </div>
+            <div class="productname">
+                Onion (Eerulli) 1kg
+            </div>
+            <div class="unit">
+                1 Kg 
+                <svg width="12" height="13" viewBox="0 0 12 13" fill="none" aria-hidden="true"
+                                strokeColor="rgba(2, 6, 12, 0.92)" fillColor="#0050FF">
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M1.309 4.277a.9.9 0 0 0-.096 1.27l3.362 3.91q.015.014.028.032c.151.176.32.373.486.519.195.17.501.377.927.377s.732-.206.927-.377c.165-.146.335-.343.486-.52l.028-.031 3.33-3.873a.9.9 0 1 0-1.365-1.173l-3.33 3.872-.076.088-.076-.088-3.362-3.91a.9.9 0 0 0-1.27-.096"
+                                    fill="#0050FF" fill-opacity="0.92"></path>
+                            </svg>
+            </div>
+            <div class="price">
+                &#8377;399 <del>&#8377;4999</del>
+            </div>
+        </div>
+        <div class="productcart">
+            <div class="productimg">
+                <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/5abfb3f08ea92d31125ca290bb0edc1b"
+                    alt="">
+            </div>
+            <div class="time">
+                4 MINS
+            </div>
+            <div class="productname">
+                Coriander (Eerulli) 1bunch
+            </div>
+            <div class="unit">
+                1 bunch x 2 
+                <svg width="12" height="13" viewBox="0 0 12 13" fill="none" aria-hidden="true"
+                                strokeColor="rgba(2, 6, 12, 0.92)" fillColor="#0050FF">
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M1.309 4.277a.9.9 0 0 0-.096 1.27l3.362 3.91q.015.014.028.032c.151.176.32.373.486.519.195.17.501.377.927.377s.732-.206.927-.377c.165-.146.335-.343.486-.52l.028-.031 3.33-3.873a.9.9 0 1 0-1.365-1.173l-3.33 3.872-.076.088-.076-.088-3.362-3.91a.9.9 0 0 0-1.27-.096"
+                                    fill="#0050FF" fill-opacity="0.92"></path>
+                            </svg>
+            </div>
+            <div class="price">
+                &#8377;399 <del>&#8377;4999</del>
+            </div>
+        </div>
+        <div class="productcart">
+            <div class="productimg">
+                <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/NI_CATALOG/IMAGES/CIW/2025/9/20/9dcdda70-4fd6-4399-b28a-5ec84c55188c_2435_1.png"
+                    alt="">
+            </div>
+            <div class="time">
+                4 MINS
+            </div>
+            <div class="productname">
+                Onion (Eerulli) 1kg
+            </div>
+            <div class="unit">
+                1 L
+                <svg width="12" height="13" viewBox="0 0 12 13" fill="none" aria-hidden="true"
+                                strokeColor="rgba(2, 6, 12, 0.92)" fillColor="#0050FF">
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M1.309 4.277a.9.9 0 0 0-.096 1.27l3.362 3.91q.015.014.028.032c.151.176.32.373.486.519.195.17.501.377.927.377s.732-.206.927-.377c.165-.146.335-.343.486-.52l.028-.031 3.33-3.873a.9.9 0 1 0-1.365-1.173l-3.33 3.872-.076.088-.076-.088-3.362-3.91a.9.9 0 0 0-1.27-.096"
+                                    fill="#0050FF" fill-opacity="0.92"></path>
+                            </svg>
+            </div>
+            <div class="price">
+                &#8377;399 <del>&#8377;4999</del>
+            </div>
+        </div>
+        <div class="productcart">
+            <div class="productimg">
+                <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/e14f5d679f7ac81a64b7ae831afcfe9a"
+                    alt="">
+            </div>
+            <div class="time">
+                4 MINS
+            </div>
+            <div class="productname">
+                Banana robusta 4 pieces 1kg
+            </div>
+            <div class="unit">
+                4 pieces 
+                <svg width="12" height="13" viewBox="0 0 12 13" fill="none" aria-hidden="true"
+                                strokeColor="rgba(2, 6, 12, 0.92)" fillColor="#0050FF">
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M1.309 4.277a.9.9 0 0 0-.096 1.27l3.362 3.91q.015.014.028.032c.151.176.32.373.486.519.195.17.501.377.927.377s.732-.206.927-.377c.165-.146.335-.343.486-.52l.028-.031 3.33-3.873a.9.9 0 1 0-1.365-1.173l-3.33 3.872-.076.088-.076-.088-3.362-3.91a.9.9 0 0 0-1.27-.096"
+                                    fill="#0050FF" fill-opacity="0.92"></path>
+                            </svg>
+            </div>
+            <div class="price">
+                &#8377;399 <del>&#8377;4999</del>
+            </div>
+        </div>
+        <div class="productcart">
+            <div class="productimg">
+                <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/054e83b5ebe789cf4b7b146319df4cfc"
+                    alt="">
+            </div>
+            <div class="time">
+                4 MINS
+            </div>
+            <div class="productname">
+                Tomato (Eerulli) 500g
+            </div>
+            <div class="unit">
+                1 Kg 
+                <svg width="12" height="13" viewBox="0 0 12 13" fill="none" aria-hidden="true"
+                                strokeColor="rgba(2, 6, 12, 0.92)" fillColor="#0050FF">
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M1.309 4.277a.9.9 0 0 0-.096 1.27l3.362 3.91q.015.014.028.032c.151.176.32.373.486.519.195.17.501.377.927.377s.732-.206.927-.377c.165-.146.335-.343.486-.52l.028-.031 3.33-3.873a.9.9 0 1 0-1.365-1.173l-3.33 3.872-.076.088-.076-.088-3.362-3.91a.9.9 0 0 0-1.27-.096"
+                                    fill="#0050FF" fill-opacity="0.92"></path>
+                            </svg>
+            </div>
+            <div class="price">
+                &#8377;22 <del>&#8377;28</del>
+            </div>
+        </div>
+        <div class="productcart">
+            <div class="productimg">
+                <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/5a167894463a877a59b4cd0d3722ef34"
+                    alt="">
+            </div>
+            <div class="time">
+                4 MINS
+            </div>
+            <div class="productname">
+                Green Chilli 1kg
+            </div>
+            <div class="unit">
+                1 Kg 
+                <svg width="12" height="13" viewBox="0 0 12 13" fill="none" aria-hidden="true"
+                                strokeColor="rgba(2, 6, 12, 0.92)" fillColor="#0050FF">
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M1.309 4.277a.9.9 0 0 0-.096 1.27l3.362 3.91q.015.014.028.032c.151.176.32.373.486.519.195.17.501.377.927.377s.732-.206.927-.377c.165-.146.335-.343.486-.52l.028-.031 3.33-3.873a.9.9 0 1 0-1.365-1.173l-3.33 3.872-.076.088-.076-.088-3.362-3.91a.9.9 0 0 0-1.27-.096"
+                                    fill="#0050FF" fill-opacity="0.92"></path>
+                            </svg>
+            </div>
+            <div class="price">
+                &#8377;399 <del>&#8377;4999</del>
+            </div>
+        </div>
+        <div class="productcart">
+            <div class="productimg">
+                <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/765ff374dd4023fde2d3936ec482814d"
+                    alt="">
+            </div>
+            <div class="time">
+                4 MINS
+            </div>
+            <div class="productname">
+                Onion (Eerulli) 1kg
+            </div>
+            <div class="unit">
+                1 Kg 
+                <svg width="12" height="13" viewBox="0 0 12 13" fill="none" aria-hidden="true"
+                                strokeColor="rgba(2, 6, 12, 0.92)" fillColor="#0050FF">
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M1.309 4.277a.9.9 0 0 0-.096 1.27l3.362 3.91q.015.014.028.032c.151.176.32.373.486.519.195.17.501.377.927.377s.732-.206.927-.377c.165-.146.335-.343.486-.52l.028-.031 3.33-3.873a.9.9 0 1 0-1.365-1.173l-3.33 3.872-.076.088-.076-.088-3.362-3.91a.9.9 0 0 0-1.27-.096"
+                                    fill="#0050FF" fill-opacity="0.92"></path>
+                            </svg>
+            </div>
+            <div class="price">
+                &#8377;399 <del>&#8377;4999</del>
+            </div>
+        </div>
+        <div class="productcart">
+            <div class="productimg">
+                <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/765ff374dd4023fde2d3936ec482814d"
+                    alt="">
+            </div>
+            <div class="time">
+                4 MINS
+            </div>
+            <div class="productname">
+                Onion (Eerulli) 1kg
+            </div>
+            <div class="unit">
+                1 Kg 
+                <svg width="12" height="13" viewBox="0 0 12 13" fill="none" aria-hidden="true"
+                                strokeColor="rgba(2, 6, 12, 0.92)" fillColor="#0050FF">
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M1.309 4.277a.9.9 0 0 0-.096 1.27l3.362 3.91q.015.014.028.032c.151.176.32.373.486.519.195.17.501.377.927.377s.732-.206.927-.377c.165-.146.335-.343.486-.52l.028-.031 3.33-3.873a.9.9 0 1 0-1.365-1.173l-3.33 3.872-.076.088-.076-.088-3.362-3.91a.9.9 0 0 0-1.27-.096"
+                                    fill="#0050FF" fill-opacity="0.92"></path>
+                            </svg>
+            </div>
+            <div class="price">
+                &#8377;399 <del>&#8377;4999</del>
+            </div>
+        </div>
+    </div>
+
+    <div class="banner">
+        <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_800/MERCHANDISING_BANNERS/IMAGES/MERCH/2025/9/10/2436d307-5a79-4dd1-9ea1-59c8fcac76b2_Stripbanner328x61All2.png" alt="">
+    </div>
+
+</body>
+
+</html>
